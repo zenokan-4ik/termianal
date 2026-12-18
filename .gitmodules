@@ -1,0 +1,6 @@
+[submodule "termianal-backend"]
+	path = termianal-backend
+	url = http://github.com/zenokan-4ik/termianal-backend
+[submodule "termianal-frontend"]
+	path = termianal-frontend
+	url = http://github.com/zenokan-4ik/termianal-frontend
